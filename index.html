@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>SkyNet – Сервисный центр</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #e0f7fa, #fff);
+      color: #222;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* ШАПКА */
+    .header {
+      background-color: #003366;
+      padding: 20px 0;
+      color: #fff;
+    }
+    
+    .header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .header h1 {
+      font-size: 28px;
+    }
+    
+    .header nav a {
+      color: #f8f8f8;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .logo img {
+      height: 100px;
+    }
+    
+    .nav a {
+      margin-left: 50px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .header nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ГЕРО */
+    .hero {
+      background: url('https://cdn.pixabay.com/photo/2015/12/08/00/32/technology-1084721_1280.jpg') center/cover no-repeat;
+      padding: 120px 20px;
+      color: rgb(8, 5, 5);
+      text-align: center;
+      text-shadow: 1px 1px 3px #000;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background-color: #0e3f51;
+      color: white;
+      padding: 15px 30px;
+      font-size: 18px;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #11bded;
+      transform: scale(1.05);
+    }
+
+    /* О НАС */
+    .about {
+      background-color: #92e469;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .about h3 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #0d47a1;
+    }
+
+    .about p {
+      font-size: 18px;
+      max-width: 800px;
+      margin: 0 auto;
+      color: #000000;
+    }
+
+    /* УСЛУГИ */
+    .services {
+      background-color: #f2f2f2;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .services h3 {
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #dadbda;
+    }
+
+    .service-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .service {
+      background: rgb(255, 252, 252);
+      padding: 20px;
+      border-radius: 12px;
+      width: 260px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .service:hover {
+      transform: translateY(-5px);
+    }
+
+    .service img {
+      height: 60px;
+      margin-bottom: 15px;
+    }
+
+    .service h4 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #d7dfd8;
+    }
+
+    /* ПОДВАЛ */
+    .footer {
+      background-color: #092d4e;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header">
+    <div class="container header-flex">
+      <div class="logo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQly8vy6WXqPZoxTZppwyOgdaRPdps_-UyzYKePumokVga8ADKp1-tbE-1-7m6T15XvinQ&usqp=CAU" alt="Логотип SkyNet">
+      </div>
+      <h1>SkyNet</h1>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="store.html">Магазин</a>
+        <a href="contact.html">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ГЛАВНЫЙ БЛОК -->
+  <section class="hero">
+    <div class="container">
+      <h2>Профессиональный сервис вашей техники</h2>
+      <p>Ремонт, настройка и продажа – всё в одном месте</p>
+      <a href="contact.html" class="btn">Оставить заявку</a>
+    </div>
+  </section>
+
+  <!-- О НАС -->
+  <section class="about">
+    <div class="container">
+      <h3>О нас</h3>
+      <p>SkyNet – это команда опытных специалистов, предоставляющих широкий спектр IT-услуг: от ремонта и настройки техники до продажи компьютерных комплектующих и аксессуаров.</p>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="services">
+    <div class="container">
+      <h3>Наши услуги</h3>
+      <div class="service-items">
+        <div class="service">
+          <img src="https://cdn-icons-png.flaticon.com/512/1046/1046857.png" alt="Ремонт">
+          <h4>Ремонт устройств</h4>
+          <p>Быстро и качественно устраним неисправности вашей техники.</p>
+        </div>
+        <div class="service">
+          <img src="https://cdn-icons-png.flaticon.com/512/2920/2920083.png" alt="Настройка ПО">
+          <h4>Настройка программ</h4>
+          <p>Установка, обновление и оптимизация программного обеспечения.</p>
+        </div>
+        <div class="service">
+          <img src="https://cdn-icons-png.flaticon.com/512/1048/1048953.png" alt="Продажа">
+          <h4>Магазин</h4>
+          <p>Аксессуары, комплектующие и готовые решения по выгодным ценам.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 SkyNet. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
